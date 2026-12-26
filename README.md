@@ -4,7 +4,7 @@ A Python-based UI test automation framework for testing e-commerce workflows on 
 
 ## Tech Stack
 - Python
-- Playwright
+- Playwright 
 - Pytest
 - Page Object Model (POM)
 - GitHub Actions
@@ -16,7 +16,7 @@ A Python-based UI test automation framework for testing e-commerce workflows on 
 - Product details verification
 - Shopping cart operations
 - Checkout information validation
-- Order summary and completion
+- Order summary and completion details
 
 ## Project Structure
 ```text
